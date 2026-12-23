@@ -23,6 +23,30 @@
       "top-right": "Üst-sağ"
     }
   },
+  "session": {
+    "verification_failed": "Hesabınız doğrulanamadı. Lütfen tekrar deneyin.",
+    "verification_error": "%s [%d] için bağlantı kontrol edilemedi."
+  },
+  "ban": {
+    "notice": "Yasaklandınız.",
+    "issued_on": "Yasaklama %s UTC tarihinde uygulandı.",
+    "issued": "${ban.notice}\n${ban.issued_on}",
+    "multiple": "%d etkin yasağınız var.\n${ban.issued_on}",
+    "permanent": "Yasağınız kalıcıdır.",
+    "expires": "Yasağınız %s UTC tarihinde sona erecek."
+  },
+  "security": {
+    "unsafe_convars": "%d güvenli olmayan convar değeri bulundu.^0\n%s\n^0Ayrıntılar için ^4https://docs.fivem.net/docs/server-manual/server-commands/^0 sayfasına bakın.",
+    "recommended_value": "^3• %s %s ^2(önerilen %s)",
+    "recommended_minimum": "^3• %s %s ^2(önerilen minimum %s)",
+    "invalid_state": "Geçersiz durum ayarlanmaya çalışıldı.",
+    "invalid_state_log": "Sunucudan %d numaralı oyuncu atılıyor - ${security.invalid_state}\n  - %s.%s = %s"
+  },
+  "dependencies": {
+    "invalid_range": "'%s' kaynağı geçersiz semver sözdizimine sahip bir bağımlılık belirtiyor (alınan: %s).",
+    "invalid_version": "'%s' kaynağının sürümü geçerli semver sözdizimine sahip değil.",
+    "incompatible_version": "'%s' kaynağının v%s sürümü, '%s' kaynağı için gereken sürüm koşulunu karşılamıyor (beklenen: %s)."
+  },
   "open_radial_menu": "Radyal menüyü aç",
   "cancel_progress": "Mevcut ilerleme çubuğunu iptal et",
   "txadmin_announcement": "%s tarafından sunucu duyurusu",
